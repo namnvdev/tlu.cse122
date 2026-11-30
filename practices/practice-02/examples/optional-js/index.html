@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ví dụ JavaScript thuần: sự kiện, menu, dialog và tab có thể dùng bằng bàn phím.">
+  <title>JavaScript tùy chọn · Demo TH02</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="demo">
+    <p class="eyebrow">JAVASCRIPT TÙY CHỌN · CSE122</p>
+    <h1>Sự kiện tạo ra tương tác</h1>
+    <p>Mỗi nút lắng nghe sự kiện <code>click</code> rồi cập nhật nội dung hoặc trạng thái nhìn thấy.</p>
+    <section class="panel" aria-labelledby="actions-title">
+      <h2 id="actions-title">Thử tương tác</h2>
+      <div class="actions">
+        <button id="change" type="button">Đổi lời chào</button>
+        <button id="toggle-message" type="button" aria-expanded="true" aria-controls="message">Ẩn ghi chú</button>
+        <button id="toggle-style" type="button" aria-pressed="false">Bật kiểu nhấn mạnh</button>
+        <button id="toggle-menu" type="button" aria-expanded="false" aria-controls="demo-menu">Mở menu</button>
+        <button id="open-dialog" type="button">Mở hộp thoại</button>
+      </div>
+      <p id="greeting" class="greeting">Xin chào, CSE122!</p>
+      <p id="message">JavaScript có thể cập nhật nội dung trang sau một sự kiện.</p>
+      <nav id="demo-menu" class="demo-menu" aria-label="Menu demo" hidden>
+        <a href="#tabs">Đi tới ví dụ tab</a>
+        <a href="#actions-title">Quay lại phần tương tác</a>
+      </nav>
+    </section>
+    <section class="panel" id="tabs" aria-labelledby="tabs-title">
+      <h2 id="tabs-title">Tab điều hướng nội dung</h2>
+      <div class="tab-list" role="tablist" aria-label="Nội dung mẫu">
+        <button id="tab-html" role="tab" type="button" aria-selected="true" aria-controls="panel-html" tabindex="0">HTML</button>
+        <button id="tab-css" role="tab" type="button" aria-selected="false" aria-controls="panel-css" tabindex="-1">CSS</button>
+        <button id="tab-js" role="tab" type="button" aria-selected="false" aria-controls="panel-js" tabindex="-1">JavaScript</button>
+      </div>
+      <div id="panel-html" role="tabpanel" aria-labelledby="tab-html" tabindex="0"><p><b>HTML</b> tạo cấu trúc, nhãn và các nút mà người dùng có thể tương tác.</p></div>
+      <div id="panel-css" role="tabpanel" aria-labelledby="tab-css" tabindex="0" hidden><p><b>CSS</b> thể hiện trạng thái đang chọn và kiểu trình bày của nội dung.</p></div>
+      <div id="panel-js" role="tabpanel" aria-labelledby="tab-js" tabindex="0" hidden><p><b>JavaScript</b> lắng nghe sự kiện, rồi cập nhật DOM và thuộc tính truy cập.</p></div>
+    </section>
+    <p id="status" class="status" role="status" aria-live="polite">Sẵn sàng thử các tương tác.</p>
+    <dialog id="demo-dialog" aria-labelledby="dialog-title">
+      <form method="dialog"><button class="close" value="close" aria-label="Đóng hộp thoại">Đóng</button></form>
+      <h2 id="dialog-title">Hộp thoại gốc của trình duyệt</h2>
+      <p>Phím Escape đóng hộp thoại; khi đóng, focus trở lại nút đã mở.</p>
+    </dialog>
+  </main>
+</body>
+</html>

@@ -1,0 +1,3 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page Layout, Overlay và Popup · Demo TH02</title><link rel="stylesheet" href="styles.css"></head><body><main class="demo"><div class="page"><header>Header · Navigation</header><div class="body"><aside>Sidebar</aside><main><h2>Nội dung chính</h2><button id="open">Mở hộp thoại</button><dialog id="info"><form method="dialog"><h3>Thông tin</h3><p>Đây là popup minh họa.</p><button>Đóng</button></form></dialog></main><aside>Thông tin phụ</aside></div><footer>Footer</footer></div>
+<script>document.querySelector('#open').addEventListener('click',()=>document.querySelector('#info').showModal())</script></main></body></html>

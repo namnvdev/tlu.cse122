@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kiểm tra dữ liệu Form · CSE122</title><link rel="stylesheet" href="styles.css"></head>
+<body><main><h1>Kiểm tra dữ liệu Form</h1><p>Dữ liệu thử chỉ được gửi tới trang cục bộ bằng GET; không có backend.</p><form action="#" method="get">
+  <label for="email-check">Email</label><input id="email-check" name="email" type="email" required autocomplete="email">
+  <label for="student-id">Mã lớp (CSE + 3 chữ số)</label><input id="student-id" name="class" pattern="CSE[0-9]{3}" minlength="6" maxlength="6" required aria-describedby="id-help">
+  <small id="id-help">Ví dụ: CSE122.</small>
+  <label for="periods">Số tiết</label><input id="periods" name="periods" type="number" min="1" max="15" step="1" required>
+  <button type="submit">Kiểm tra dữ liệu mẫu</button>
+</form><p id="result" aria-live="polite">Biểu mẫu minh họa trên thiết bị.</p></main></body></html>

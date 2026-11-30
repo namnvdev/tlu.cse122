@@ -1,0 +1,4 @@
+* { box-sizing:border-box; } body { margin:0; padding:20px; font:16px/1.6 system-ui,Arial,sans-serif; color:#173966; } .demo { max-width:820px; margin:auto; } :root { --ink: #173966; --accent: #0878f9; }
+.card { color: var(--ink); background: linear-gradient(135deg,#eaf4ff,#fff); border: 1px solid #b8d8fb; border-radius: 16px; padding: 24px; box-shadow: 0 12px 28px rgb(23 57 102 / 12%); }
+.tag { background: hsl(211 100% 95%); color: #075fbf; padding: 4px 8px; border-radius: 99px; }
+.card a:focus-visible { outline: 3px solid #ffbf47; outline-offset: 3px; }

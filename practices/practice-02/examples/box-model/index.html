@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ví dụ độc lập minh họa cách tính kích thước CSS Box Model.">
+  <title>Demo Box Model · CSE122</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow">CSS · BOX MODEL</p>
+  <h1>Mỗi phần tử là một chiếc hộp</h1>
+  <p class="intro">Cùng đặt <code>width: 240px</code>, <code>padding: 16px</code> và <code>border: 2px</code>. Thay đổi <code>box-sizing</code> để so sánh.</p>
+  <section class="comparison" aria-label="So sánh chiều rộng hộp">
+    <article class="example-card">
+      <h2>content-box</h2>
+      <div class="measure measure-wide"><div class="box content-box"><span>Vùng content<br>240px</span></div></div>
+      <p class="equation">240 + 32 padding + 4 border = <b>276px</b></p>
+      <p class="detail">width chỉ tính content; padding và border làm hộp rộng thêm.</p>
+    </article>
+    <article class="example-card">
+      <h2>border-box</h2>
+      <div class="measure measure-fixed"><div class="box border-box"><span>Vùng content<br>204px</span></div></div>
+      <p class="equation">240px gồm content + padding + border</p>
+      <p class="detail">Content còn 240 − 32 − 4 = <b>204px</b>.</p>
+    </article>
+  </section>
+  <section class="spacing-card" aria-labelledby="spacing-heading">
+    <div><p class="eyebrow">KHOẢNG CÁCH THẺ</p><h2 id="spacing-heading">Card dùng padding và gap</h2><p>Padding tạo khoảng bên trong card; gap tách các card trong nhóm.</p></div>
+    <div class="card-row"><article class="mini-card"><b>Content</b><span>Padding 16px</span></article><article class="mini-card"><b>Khoảng cách</b><span>Gap 12px</span></article><article class="mini-card"><b>Căn giữa</b><span>margin-inline: auto</span></article></div>
+  </section>
+  <p class="observe">Mở DevTools → Elements và chọn từng hộp để xem sơ đồ content, padding, border, margin.</p>
+  <p class="back-link"><a href="../../topics/box-model.html">← Quay lại bài Box Model</a></p>
+</main>
+</body>
+</html>

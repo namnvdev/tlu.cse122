@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Phần tử &amp; thuộc tính Form · CSE122</title><link rel="stylesheet" href="styles.css"></head>
+<body><main><h1>Phần tử &amp; thuộc tính Form</h1><p>Dữ liệu thử chỉ được gửi tới trang cục bộ bằng GET; không có backend.</p><form action="#" method="get">
+  <label for="student-name">Họ và tên</label><input id="student-name" name="name" type="text" autocomplete="name" required>
+  <label for="student-email">Email</label><input id="student-email" name="email" type="email" autocomplete="email" required>
+  <label for="age">Tuổi</label><input id="age" name="age" type="number" min="16" max="100">
+  <label for="birthday">Ngày sinh</label><input id="birthday" name="birthday" type="date">
+  <label for="phone">Điện thoại</label><input id="phone" name="phone" type="tel" autocomplete="tel">
+  <label for="website">Website</label><input id="website" name="website" type="url">
+  <label for="search">Tìm kiếm</label><input id="search" name="q" type="search">
+  <label for="level">Mức độ quan tâm</label><input id="level" name="level" type="range" min="1" max="5" value="3">
+  <label for="accent">Màu yêu thích</label><input id="accent" name="accent" type="color" value="#0878f9">
+  <label for="attachment">Tệp mẫu</label><input id="attachment" name="attachment" type="file" disabled>
+  <input type="hidden" name="source" value="demo-local">
+  <fieldset><legend>Hình thức học</legend><label><input type="radio" name="mode" value="online" checked> Trực tuyến</label><label><input type="radio" name="mode" value="campus"> Tại trường</label></fieldset>
+  <label><input type="checkbox" name="updates" value="html" checked> HTML</label><label><input type="checkbox" name="updates" value="css"> CSS</label>
+  <label for="topic">Chủ đề</label><select id="topic" name="topic"><optgroup label="Nền tảng"><option value="html">HTML</option><option value="css" selected>CSS</option></optgroup></select>
+  <label for="interest">Gợi ý chủ đề</label><input id="interest" name="interest" list="topics"><datalist id="topics"><option value="JavaScript"><option value="Accessibility"></datalist>
+  <label for="note">Ghi chú</label><textarea id="note" name="note" rows="3" placeholder="Ghi chú tùy chọn"></textarea>
+  <label for="class-code">Mã lớp (chỉ đọc)</label><input id="class-code" name="class" value="CSE122" readonly>
+  <button type="submit">Xem cặp name-value</button><button type="reset">Xóa lựa chọn</button>
+</form><p id="result" aria-live="polite">Biểu mẫu minh họa trên thiết bị.</p></main></body></html>

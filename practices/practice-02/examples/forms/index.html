@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Form đăng ký · CSE122</title><link rel="stylesheet" href="styles.css"></head>
+<body><main><h1>Đăng ký nhận tin</h1><p>Các trường có dấu * là bắt buộc.</p>
+  <form action="#" method="get">
+    <label for="name">Họ và tên *</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2">
+    <label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" required>
+    <label for="age">Tuổi</label><input id="age" name="age" type="number" min="16" max="100">
+    <label for="topic">Chủ đề quan tâm</label><select id="topic" name="topic"><option value="html">HTML</option><option value="css">CSS</option><option value="web">Phát triển Web</option></select>
+    <label for="message">Ghi chú</label><textarea id="message" name="message" rows="3"></textarea>
+    <label class="check"><input name="consent" type="checkbox" required> Tôi đồng ý nhận email cập nhật.</label>
+    <button type="submit">Đăng ký</button>
+  </form>
+</main></body></html>

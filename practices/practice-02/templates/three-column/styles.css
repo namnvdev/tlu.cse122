@@ -1,0 +1,1 @@
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 Arial,sans-serif;color:#18345a}header,footer{padding:14px 5%;background:#eff7ff}.columns{max-width:1100px;margin:24px auto;padding:0 16px;display:grid;grid-template-columns:1fr 2fr 1fr;gap:12px}.columns>*{padding:15px;background:#f8fbff;border:1px solid #d4e6fb;border-radius:8px}h2{font-size:17px}footer{text-align:center}

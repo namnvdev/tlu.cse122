@@ -1,0 +1,3 @@
+* { box-sizing:border-box; } body { margin:0; padding:20px; font:16px/1.6 system-ui,Arial,sans-serif; color:#173966; } .demo { max-width:820px; margin:auto; } .columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 700px; margin-inline: auto; }
+.columns article { padding: 24px; background: #eaf4ff; border-radius: 8px; }
+/* Mẫu cũ: float:left; width:30%; — cần xử lý clear */

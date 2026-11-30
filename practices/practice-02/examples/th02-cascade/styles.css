@@ -1,0 +1,4 @@
+* { box-sizing:border-box; } body { margin:0; padding:20px; font:16px/1.6 system-ui,Arial,sans-serif; color:#173966; } .demo { max-width:820px; margin:auto; } p { color: #173966; }
+.notice { padding: 12px; }
+[data-kind="info"] { border-left: 4px solid #0878f9; }
+main > p  p { margin-top: 8px; }

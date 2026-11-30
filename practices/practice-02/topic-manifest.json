@@ -1,0 +1,215 @@
+{
+  "title": "TH02 · Sổ tay HTML & CSS",
+  "groups": [
+    {
+      "id": "html",
+      "title": "HTML",
+      "topics": [
+        {
+          "id": "html-document",
+          "title": "Cấu trúc tài liệu & Semantic HTML",
+          "href": "topics/html-document.html",
+          "status": "ready"
+        },
+        {
+          "id": "text-links-images",
+          "title": "Văn bản, liên kết & hình ảnh",
+          "href": "topics/text-links-images.html",
+          "status": "ready"
+        },
+        {
+          "id": "lists-tables",
+          "title": "Danh sách & bảng",
+          "href": "topics/lists-tables.html",
+          "status": "ready"
+        },
+        {
+          "id": "multimedia-attributes",
+          "title": "Media & thuộc tính phổ biến",
+          "href": "topics/multimedia-attributes.html",
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Forms",
+      "topics": [
+        {
+          "id": "form-elements",
+          "title": "Phần tử & thuộc tính Form",
+          "href": "topics/form-elements.html",
+          "status": "ready"
+        },
+        {
+          "id": "form-validation",
+          "title": "Kiểm tra dữ liệu Form",
+          "href": "topics/form-validation.html",
+          "status": "ready"
+        },
+        {
+          "id": "form-styling",
+          "title": "Tạo kiểu & bố cục Form",
+          "href": "topics/form-styling.html",
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "css",
+      "title": "CSS",
+      "topics": [
+        {
+          "id": "cascade",
+          "title": "CSS Syntax, Selectors và Cascade",
+          "href": "topics/cascade.html",
+          "status": "ready"
+        },
+        {
+          "id": "color-type",
+          "title": "Màu sắc, nền và kiểu giao diện",
+          "href": "topics/color-type.html",
+          "status": "ready"
+        },
+        {
+          "id": "typography-units",
+          "title": "Typography và CSS Units",
+          "href": "topics/typography-units.html",
+          "status": "ready"
+        },
+        {
+          "id": "box-model",
+          "title": "Box Model, kích thước và khoảng cách",
+          "href": "topics/box-model.html",
+          "status": "ready"
+        },
+        {
+          "id": "display-position",
+          "title": "Display, Position, Overflow và Z-index",
+          "href": "topics/display-position.html",
+          "status": "ready"
+        },
+        {
+          "id": "pseudo-effects",
+          "title": "Pseudo-classes, Effects và CSS Variables",
+          "href": "topics/pseudo-effects.html",
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "title": "Layout",
+      "topics": [
+        {
+          "id": "normal-flow-columns",
+          "title": "Normal Flow, căn chỉnh và Columns",
+          "href": "topics/normal-flow-columns.html",
+          "status": "ready"
+        },
+        {
+          "id": "flexbox",
+          "title": "Flexbox",
+          "href": "topics/flexbox.html",
+          "status": "ready"
+        },
+        {
+          "id": "grid",
+          "title": "CSS Grid",
+          "href": "topics/grid.html",
+          "status": "ready"
+        },
+        {
+          "id": "page-overlay",
+          "title": "Page Layout, Overlay và Popup",
+          "href": "topics/page-overlay.html",
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "components",
+      "title": "Components",
+      "topics": [
+        {
+          "id": "navigation-header",
+          "title": "Navigation & Menus",
+          "href": "topics/navigation-menus.html",
+          "status": "ready"
+        },
+        {
+          "id": "hero-buttons",
+          "title": "Buttons, Badges & Alerts",
+          "href": "topics/buttons-badges-alerts.html",
+          "status": "ready"
+        },
+        {
+          "id": "cards",
+          "title": "Cards",
+          "href": "topics/cards.html",
+          "status": "ready"
+        },
+        {
+          "id": "tables-lists",
+          "title": "Lists & Data Tables",
+          "href": "topics/lists-data-tables.html",
+          "status": "ready"
+        },
+        {
+          "id": "forms-ui",
+          "title": "Forms UI",
+          "href": "topics/forms-ui.html",
+          "status": "ready"
+        },
+        {
+          "id": "sidebar-footer",
+          "title": "Banner, Gallery, Footer & Popup",
+          "href": "topics/banner-gallery-footer-popup.html",
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "templates",
+      "title": "Templates",
+      "topics": [
+        {
+          "id": "product-catalog-template",
+          "title": "Product Catalog template",
+          "href": "topics/product-catalog-template.html",
+          "status": "ready"
+        },
+        {
+          "id": "news-website-template",
+          "title": "News Website template",
+          "href": "topics/news-website-template.html",
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "javascript",
+      "title": "JavaScript tùy chọn",
+      "topics": [
+        {
+          "id": "javascript-basics",
+          "title": "JavaScript cơ bản",
+          "href": "topics/javascript-basics.html",
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Thực hành",
+      "topics": [
+        {
+          "id": "guided-practice",
+          "title": "Bài thực hành có hướng dẫn",
+          "href": "topics/guided-practice.html",
+          "status": "ready"
+        }
+      ]
+    }
+  ]
+}

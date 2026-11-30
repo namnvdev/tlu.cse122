@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; color: #173153; background: #f8fbff; font: 15px/1.55 Arial, sans-serif; }
+main { width: min(900px, 100%); margin-inline: auto; }
+.eyebrow { margin: 0 0 5px; color: #0878f9; font-size: 12px; font-weight: 800; letter-spacing: .08em; }
+h1 { margin: 0; color: #102759; font-size: clamp(26px, 5vw, 38px); }
+.intro { max-width: 700px; color: #536b8d; }
+code { padding: 1px 4px; border-radius: 4px; background: #eaf3ff; color: #104b8c; }
+.comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 20px 0; }
+.example-card, .spacing-card { min-width: 0; padding: 16px; border: 1px solid #c9def7; border-radius: 12px; background: #fff; }
+.example-card h2 { margin: 0 0 12px; color: #173966; font-size: 18px; }
+.measure { display: flex; align-items: center; justify-content: center; min-height: 112px; overflow: auto; background: repeating-linear-gradient(135deg, #f3f8fe, #f3f8fe 8px, #fff 8px, #fff 16px); }
+.measure-wide { padding: 0 8px; }
+.measure-fixed { padding: 0 8px; }
+.box { flex: none; width: 240px; max-width: calc(100vw - 96px); padding: 16px; border: 2px solid #0878f9; background: #dceeff; color: #173966; text-align: center; }
+.content-box { box-sizing: content-box; }
+.border-box { box-sizing: border-box; border-color: #24834c; background: #e5f6ec; }
+.equation { margin: 12px 0 2px; color: #173966; font-size: 14px; }
+.equation b { color: #0878f9; }
+.detail { margin: 0; color: #536b8d; font-size: 13px; }
+.spacing-card { display: grid; grid-template-columns: minmax(180px, .8fr) 1.2fr; align-items: center; gap: 16px; }
+.spacing-card h2 { margin: 0 0 4px; color: #173966; font-size: 18px; }
+.spacing-card p:not(.eyebrow) { margin: 0; color: #536b8d; font-size: 13px; }
+.card-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.mini-card { display: grid; gap: 5px; padding: 16px; border: 1px solid #c9def7; border-radius: 9px; background: #f8fbff; color: #173966; }
+.mini-card span { color: #536b8d; font-size: 12px; }
+.observe { margin: 18px 0 0; padding: 10px 12px; border-left: 3px solid #0878f9; background: #edf6ff; color: #345078; font-size: 13px; }
+.back-link { margin: 14px 0 0; font-size: 13px; }
+.back-link a { color: #075fbf; }
+@media (max-width: 620px) { body { padding: 14px; } .comparison, .spacing-card { grid-template-columns: 1fr; } .card-row { grid-template-columns: 1fr; } }

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tạo kiểu &amp; bố cục Form · CSE122</title><link rel="stylesheet" href="styles.css"></head>
+<body><main><h1>Tạo kiểu &amp; bố cục Form</h1><p>Dữ liệu thử chỉ được gửi tới trang cục bộ bằng GET; không có backend.</p><form class="sample-form">
+  <div class="field"><label for="full-name">Họ và tên</label><input id="full-name" name="name" autocomplete="name" required><small>Nhập họ tên để hiển thị trên hồ sơ.</small></div>
+  <div class="field"><label for="contact">Email liên hệ</label><input id="contact" name="email" type="email" autocomplete="email" required></div>
+  <div class="field"><label for="readonly-code">Mã lớp (chỉ đọc)</label><input id="readonly-code" name="class" value="CSE122" readonly></div>
+  <label class="check"><input type="checkbox" name="updates"> Nhận bản tin mẫu</label>
+  <button type="submit">Lưu bản nháp</button>
+</form><p id="result" aria-live="polite">Biểu mẫu minh họa trên thiết bị.</p></main></body></html>

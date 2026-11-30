@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ví dụ về cấu trúc HTML và nội dung cơ bản.">
+  <title>HTML cơ bản · CSE122</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><strong>CSE122 News</strong><nav><a href="#article">Bài viết</a> <a href="#media">Media</a></nav></header>
+  <main>
+    <article id="article">
+      <p class="eyebrow">HTML · BÀI VIẾT</p>
+      <h1>Trang Web được tạo từ HTML</h1>
+      <p>HTML mô tả <strong>cấu trúc</strong> và <em>ý nghĩa</em> của nội dung trang.</p>
+      <h2>Các bước học</h2>
+      <ol><li>Viết nội dung</li><li>Chia nội dung thành phần</li><li>Kiểm tra trong trình duyệt</li></ol>
+      <p>Tìm hiểu thêm tại <a href="https://developer.mozilla.org/vi/docs/Learn_web_development/Core/Structuring_content">MDN Web Docs</a>.</p>
+      <figure><div class="image-placeholder" role="img" aria-label="Minh họa trang HTML gồm phần đầu và nội dung">&lt;header&gt; → &lt;main&gt;</div><figcaption>Minh họa cấu trúc trang.</figcaption></figure>
+    </article>
+    <section id="media"><h2>Media và nhúng trang</h2><p>Ví dụ media dùng điều khiển gốc; thay đường dẫn source bằng tệp media của bạn.</p><audio controls aria-label="Trình phát âm thanh mẫu"></audio><video controls width="100%" aria-label="Trình phát video mẫu"></video><iframe title="Ví dụ nội dung nhúng" srcdoc="<p>Nội dung trong iframe</p>"></iframe></section>
+  </main>
+  <footer><p>© 2026 CSE122 News</p></footer>
+</body>
+</html>

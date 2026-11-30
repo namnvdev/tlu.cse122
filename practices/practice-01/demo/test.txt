@@ -8,4 +8,4 @@ test
 
 
  git fetch -a
- git pull -u origin b-test
+ git pull origin main 

@@ -1,0 +1,4 @@
+* { box-sizing:border-box; } body { margin:0; padding:20px; font:16px/1.6 system-ui,Arial,sans-serif; color:#173966; } .demo { max-width:820px; margin:auto; } .menu { display:flex; align-items:center; gap:16px; flex-wrap:wrap; padding:12px; background:#f2f7fd; }
+.menu b { margin-right:auto; }
+.cards { display:flex; flex-wrap:wrap; gap:12px; }
+.cards article { flex:1 1 150px; padding:24px; background:#eaf4ff; }
