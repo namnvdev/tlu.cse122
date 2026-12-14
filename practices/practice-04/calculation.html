@@ -6,52 +6,10 @@ if (!Number.isFinite(a) || !Number.isFinite(b)) {
   result.textContent = "Không thể chia cho 0.";
 } else {
   result.textContent = String(calculate(a, b, operator.value));
-}</code></pre><p class="note">Đọc mã từ trên xuống: dữ liệu → xử lý → kết quả. Các nội dung do người dùng nhập được đưa vào trang bằng <code>textContent</code>.</p></section><section class="doc-section"><h2>Demo chạy được</h2><p>Nhập hai số, phép tính và mức giảm giá để xem kết quả. Đây là trang độc lập; mã hiển thị bên dưới khớp với tệp demo đã tải.</p><div class="preview"><iframe title="Demo Tính toán với JavaScript" src="examples/calculation/index.html"></iframe></div><p><a class="button-link" href="examples/calculation/index.html" target="_blank" rel="noopener">Mở demo riêng ↗</a> <a class="button-link" download href="examples/calculation/index.html">Tải HTML + CSS</a> <a class="button-link" download href="examples/calculation/app.js">Tải app.js</a></p><pre class="code"><code>function readNumber(id) {
-  const value = Number(document.querySelector(`#${id}`).value);
-  return Number.isFinite(value) ? value : NaN;
-}
-
-document.querySelector(&quot;#calculate&quot;).addEventListener(&quot;click&quot;, () =&gt; {
-  const a = readNumber(&quot;a&quot;);
-  const b = readNumber(&quot;b&quot;);
-  const operator = document.querySelector(&quot;#op&quot;).value;
-  const result = document.querySelector(&quot;#calcResult&quot;);
-  if (!Number.isFinite(a) || !Number.isFinite(b)) {
-    result.textContent = &quot;Vui lòng nhập số hợp lệ.&quot;;
-    return;
-  }
-  if ((operator === &quot;/&quot; || operator === &quot;%&quot;) &amp;&amp; b === 0) {
-    result.textContent = &quot;Không thể chia cho 0.&quot;;
-    return;
-  }
-  const operations = {
-    &quot;+&quot;: (x, y) =&gt; x + y,
-    &quot;-&quot;: (x, y) =&gt; x - y,
-    &quot;*&quot;: (x, y) =&gt; x * y,
-    &quot;/&quot;: (x, y) =&gt; x / y,
-    &quot;%&quot;: (x, y) =&gt; x % y
-  };
-  result.textContent = `Kết quả: ${operations[operator](a, b)}`;
+}</code></pre><p class="note">Đọc mã từ trên xuống: dữ liệu → xử lý → kết quả. Các nội dung do người dùng nhập được đưa vào trang bằng <code>textContent</code>.</p></section><section class="doc-section"><h2>Demo chạy được</h2><p>Nhập hai số, phép tính và mức giảm giá để xem kết quả. Đây là trang độc lập; mã hiển thị bên dưới khớp với tệp demo đã tải.</p><div class="preview"><iframe title="Demo Tính toán với JavaScript" src="examples/calculation/index.html"></iframe></div><p><a class="button-link" href="examples/calculation/index.html" target="_blank" rel="noopener">Mở demo riêng ↗</a> <a class="button-link" download href="examples/calculation/index.html">Tải HTML + CSS</a> <a class="button-link" download href="examples/calculation/app.js">Tải app.js</a></p><pre class="code"><code>const operations = { "+": (a,b) =&gt; a+b, "-": (a,b) =&gt; a-b, "*": (a,b) =&gt; a*b, "/": (a,b) =&gt; a/b, "%": (a,b) =&gt; a%b };
+document.querySelector("#calculate").addEventListener("click", () =&gt; {
+  const a=Number(document.querySelector("#a").value), b=Number(document.querySelector("#b").value), op=document.querySelector("#op").value;
+  document.querySelector("#calcResult").textContent = !Number.isFinite(a)||!Number.isFinite(b) ? "Nhập hai số hợp lệ." : ((op==="/"||op==="%")&amp;&amp;b===0) ? "Không thể chia cho 0." : `Kết quả: ${operations[op](a,b)}`;
 });
-
-document.querySelector(&quot;#average&quot;).addEventListener(&quot;click&quot;, () =&gt; {
-  const scores = [&quot;score1&quot;, &quot;score2&quot;, &quot;score3&quot;].map(readNumber);
-  const valid = scores.every(score =&gt; Number.isFinite(score) &amp;&amp; score &gt;= 0 &amp;&amp; score &lt;= 10);
-  document.querySelector(&quot;#averageResult&quot;).textContent = valid
-    ? `Điểm trung bình: ${(scores.reduce((sum, score) =&gt; sum + score, 0) / scores.length).toFixed(2)}`
-    : &quot;Mỗi điểm phải nằm trong khoảng 0–10.&quot;;
-});
-
-document.querySelector(&quot;#order&quot;).addEventListener(&quot;click&quot;, () =&gt; {
-  const price = readNumber(&quot;price&quot;);
-  const qty = readNumber(&quot;qty&quot;);
-  const discount = readNumber(&quot;discount&quot;);
-  const output = document.querySelector(&quot;#orderResult&quot;);
-  if (price &lt; 0 || qty &lt; 1 || discount &lt; 0 || discount &gt; 100) {
-    output.textContent = &quot;Kiểm tra đơn giá, số lượng và mức giảm 0–100%.&quot;;
-    return;
-  }
-  const subtotal = price * qty;
-  output.textContent = `Tạm tính ${subtotal.toLocaleString(&quot;vi-VN&quot;)} đ · Sau giảm ${ (subtotal * (1 - discount / 100)).toLocaleString(&quot;vi-VN&quot;)} đ`;
-});
-</code></pre></section><section class="doc-section"><h2>Thử sửa</h2><p>Thêm một điều kiện hoặc thay nội dung kết quả; lưu tệp và tải lại demo. Kiểm tra kết quả trong trình duyệt, sau đó xem Console nếu có lỗi.</p><p><b>Gợi ý:</b> Bổ sung xác thực trường hợp nhập rỗng, số âm và chia dư.</p></section><nav class="topic-pagination"><a href="index.html">← Tổng quan TH04</a><a href="application.html">TechStore →</a></nav></article></main><script src="../../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script></body></html>
+document.querySelector("#average").addEventListener("click",()=&gt;{const s=[1,2,3].map(i=&gt;Number(document.querySelector(`#score${i}`).value));document.querySelector("#averageResult").textContent=s.every(x=&gt;x&gt;=0&amp;&amp;x&lt;=10)?`Điểm trung bình: ${(s.reduce((a,b)=&gt;a+b,0)/3).toFixed(2)}`:"Điểm phải trong khoảng 0–10."});
+document.querySelector("#order").addEventListener("click",()=&gt;{const p=Number(price.value),q=Number(qty.value),d=Number(discount.value);orderResult.textContent=p&gt;=0&amp;&amp;q&gt;0&amp;&amp;d&gt;=0&amp;&amp;d&lt;=100?`Thành tiền: ${(p*q*(1-d/100)).toLocaleString("vi-VN")} đ`:"Kiểm tra đơn giá, số lượng và giảm giá."});</code></pre></section><section class="doc-section"><h2>Thử sửa</h2><p>Thêm một điều kiện hoặc thay nội dung kết quả; lưu tệp và tải lại demo. Kiểm tra kết quả trong trình duyệt, sau đó xem Console nếu có lỗi.</p><p><b>Gợi ý:</b> Bổ sung xác thực trường hợp nhập rỗng, số âm và chia dư.</p></section><nav class="topic-pagination"><a href="index.html">← Tổng quan TH04</a><a href="application.html">TechStore →</a></nav></article></main><script src="../../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script></body></html>

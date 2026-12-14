@@ -1,7 +1,3 @@
-const input = document.querySelector("#value");
-const output = document.querySelector("#output");
-document.querySelector("#run").addEventListener("click", () => {
-  const value = input.value.trim();
-  output.textContent = value ? `Kết quả: ${value} · đã xử lý bằng JavaScript.` : "Hãy nhập một giá trị.";
-});
-document.querySelector("#reset").addEventListener("click", () => { input.value = "Web"; output.textContent = "Sẵn sàng."; });
+const menuItems=["Trang chủ","Sản phẩm","Tin tức","Liên hệ"],list=document.querySelector("#links");
+menuItems.forEach((label,index)=>{const li=document.createElement("li");li.className="nav-item";const a=document.createElement("a");a.className="nav-link";a.href="#";a.textContent=label;a.addEventListener("click",()=>{list.querySelectorAll(".nav-link").forEach(x=>x.classList.remove("active"));a.classList.add("active");document.querySelector("#selected").textContent=`Đang xem: ${label}`});li.append(a);list.append(li)});
+document.querySelector("#catalog").addEventListener("click",()=>document.querySelector("#submenu").classList.toggle("d-none"));
