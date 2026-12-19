@@ -4,3 +4,5 @@ config.json
 .vscode/
 agents/
 *.ps1
+/examination/midterm/*
+#!/examination/midterm/ex01-techstore/
