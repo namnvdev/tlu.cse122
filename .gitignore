@@ -5,4 +5,5 @@ config.json
 agents/
 *.ps1
 /examination/midterm/*
+/demos/lecture-10/techstore/node_modules/
 #!/examination/midterm/ex01-techstore/
