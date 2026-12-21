@@ -27,4 +27,4 @@ Vite writes the static site to `dist/`. The config uses relative asset paths (`b
 - `src/services/products.js`: Fetch/Axios HTTP client comparison.
 - `src/vanilla/app.js`: DOM creation, event listeners and explicit rendering.
 - `src/react/App.jsx`: JSX, components, props, state, effects and conditional/list rendering.
-- `data/products.json`: shared TechStore data.
+- `public/data/products.json`: shared TechStore data copied to `dist/data/products.json` for static hosting.
