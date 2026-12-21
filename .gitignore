@@ -10,8 +10,8 @@ agents/
 !/examination/midterm/ex01-techstore/**
 
 # Publish EX02 only
-!/examination/midterm/ex02-travel-explorer/
-!/examination/midterm/ex02-travel-explorer/**
+!/examination/midterm/ex02-travel/
+!/examination/midterm/ex02-travel/**
 
 
 # Shared midterm pages and stylesheet
