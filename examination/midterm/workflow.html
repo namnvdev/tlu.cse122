@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quy trình Git và nộp bài · CSE122</title><link rel="stylesheet" href="../../assets/vendor/bootstrap/bootstrap.min.css"><link rel="stylesheet" href="../../assets/css/course.css"><link rel="stylesheet" href="midterm.css"></head>
+<body><header class="site-header"><a class="identity" href="../../index.html"><img src="../../assets/images/tlu-logo.png" alt="Logo Trường Đại học Thủy Lợi"><span><b>CSE122</b><small>Phát triển ứng dụng Web</small></span></a><nav aria-label="Điều hướng chính"><a href="index.html">Thi giữa kỳ</a><a href="evaluation.html">Đánh giá</a><a href="../../index.html">Trang chủ</a></nav></header>
+<main class="exam-content"><section class="exam-hero"><p class="eyebrow">CSE122 · THI GIỮA KỲ</p><h1>Quy trình Git, GitHub và nộp bài</h1><p>Tạo repository trước giờ thi, làm việc theo các mốc phát triển và đẩy commit cuối lên GitHub trước hạn.</p></section>
+<section><h2>01 · Tạo GitHub Repository</h2><p>Tạo repository tên <code>CSE122-MIDTERM-MSV</code>. Chọn repository trống, không khởi tạo README.</p></section>
+<section><h2>02 · Thiết lập dự án cục bộ</h2><pre class="code">mkdir cse122-midterm
+cd cse122-midterm
+git init -b main
+git remote add origin REPOSITORY_URL</pre></section>
+<section><h2>03 · Thêm starter và khởi tạo</h2><p>Tải starter của đề được phân công, giải nén vào thư mục dự án.</p><pre class="code">git add .
+git commit -m "Initial starter"
+git push -u origin main</pre></section>
+<section><h2>04–07 · Phát triển theo giai đoạn</h2><div class="criteria"><article class="brief-card"><b>HTML</b><p>Hoàn thiện cấu trúc và nội dung.</p><code>git commit -m "Complete HTML structure"</code></article><article class="brief-card"><b>CSS</b><p>Hoàn thiện giao diện và responsive.</p><code>git commit -m "Complete CSS styling"</code></article><article class="brief-card"><b>JavaScript</b><p>Thêm giỏ hàng và kiểm tra form.</p><code>git commit -m "Implement JavaScript functionality"</code></article><article class="brief-card"><b>Kiểm thử</b><p>Sửa lỗi và lưu trạng thái hoàn chỉnh.</p><code>git commit -m "Finalize website"</code></article></div><pre class="code">git add .
+git commit -m "Meaningful description"
+git push</pre><p>Tạo commit có nội dung thực tế ở từng giai đoạn; không tạo commit rỗng để đủ số lượng.</p></section>
+<section><h2>08 · Bật GitHub Pages</h2><ol><li>Mở <b>Settings → Pages</b>.</li><li>Chọn <b>Deploy from a branch</b>.</li><li>Chọn nhánh <code>main</code> và thư mục <code>/ (root)</code>, sau đó lưu.</li></ol><p>Pages có thể triển khai sau giờ thi. Không sửa source sau khi đã chốt bài nộp.</p></section>
+<section><h2>Thông tin cần nộp</h2><ul><li>Mã số sinh viên và họ tên.</li><li>Mã đề thi được phân công.</li><li>URL GitHub Repository và GitHub Pages.</li><li>Giảng viên ghi lại commit SHA cuối cùng được chấp nhận.</li></ul><p class="notice">Commit timestamp không phải bằng chứng duy nhất về thời điểm nộp. Source phải được push trước hạn; giảng viên ghi nhận commit SHA đã nhận.</p></section>
+<p><a class="button primary" href="index.html">Danh sách đề thi</a> <a class="button secondary" href="evaluation.html">Xem tiêu chí đánh giá</a></p></main><footer class="site-footer"><div class="wrap"><span><b>CSE122</b> · Thi giữa kỳ · Quy trình Git</span><a href="../../index.html">Trang chủ →</a></div></footer></body></html>

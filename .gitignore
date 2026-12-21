@@ -8,3 +8,9 @@ agents/
 /demos/lecture-10/techstore/node_modules/
 !/examination/midterm/ex01-techstore/
 !/examination/midterm/ex01-techstore/**
+
+# Shared midterm pages and stylesheet
+!/examination/midterm/index.html
+!/examination/midterm/midterm.css
+!/examination/midterm/workflow.html
+!/examination/midterm/evaluation.html
