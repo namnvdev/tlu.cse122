@@ -6,12 +6,14 @@ agents/
 *.ps1
 /examination/midterm/*
 /demos/lecture-10/techstore/node_modules/
+
+#Publish EX01
 /examination/midterm/ex01-techstore/
 /examination/midterm/ex01-techstore/**
 
 # Publish EX02 only
-!/examination/midterm/ex02-travel/
-!/examination/midterm/ex02-travel/**
+/examination/midterm/ex02-travel/
+/examination/midterm/ex02-travel/**
 
 
 # Shared midterm pages and stylesheet
