@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const endpoint = `${import.meta.env.BASE_URL}data/products.json`;
+const endpoint = `${import.meta.env.BASE_URL}/public/data/products.json`;
 export async function listProducts(client, signal) {
   if (client === 'axios') {
     const response = await axios.get(endpoint, { signal, headers: { Accept: 'application/json' } });
