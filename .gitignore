@@ -16,8 +16,12 @@ agents/
 /examination/midterm/ex02-travel/**
 
 # Publish EX03 only
-!/examination/midterm/ex03-coffee/
-!/examination/midterm/ex03-coffee/**
+/examination/midterm/ex03-coffee/
+/examination/midterm/ex03-coffee/**
+
+# Publish EX04 only
+!/examination/midterm/ex04-fitness/
+!/examination/midterm/ex04-fitness/**
 
 
 # Shared midterm pages and stylesheet
